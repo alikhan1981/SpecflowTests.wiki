@@ -1,4 +1,5 @@
 Welcome to the SpecflowTests wiki! 
 
 @Author : Nasir Khan.
-Spec flow framework with page object design pattern. 
+A sample test automation framework using specflow tool and page object design pattern.
+ 
